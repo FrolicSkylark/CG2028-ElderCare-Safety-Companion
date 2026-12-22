@@ -1,0 +1,26 @@
+# Local STM32CubeIDE workspace and generated build files
+.metadata/
+Debug/
+Release/
+*.elf
+*.bin
+*.hex
+*.map
+*.o
+*.d
+*.su
+*.cyclo
+*.list
+*.log
+*.launch
+*.cfg
+# Personal connection details
+network_config_local.h
+.env
+.env.*
+# OS/editor temporary files
+.DS_Store
+._*
+Thumbs.db
+*.swp
+*~
